@@ -1,0 +1,38 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/settings.json
+*.swp
+*.swo
+
+# Large output files (keep PNGs for reference, but ignore HDF5/NPY dumps)
+*.h5
+*.npy
+*.npz
+
+# Slurm job outputs
+*.out
+*.err
+slurm-*.out
